@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-04T17:08:40Z",
+  "generated": "2026-11-12T00:46:37Z",
   "image": "sonarr",
   "tags": {
     "latest": {
       "app_version": "4.0.20.3014",
       "arch": "amd64",
-      "generated": "2026-11-04T17:06:16Z",
+      "generated": "2026-11-12T00:45:56Z",
       "packages": {
         "dotnet": [
           {
@@ -1048,7 +1048,7 @@
     "nightly": {
       "app_version": "4.0.20.3012",
       "arch": "amd64",
-      "generated": "2026-11-04T17:07:48Z",
+      "generated": "2026-11-12T00:45:19Z",
       "packages": {
         "dotnet": [
           {
@@ -2091,7 +2091,7 @@
     "pkg": {
       "app_version": "4.0.20.3014",
       "arch": "amd64",
-      "generated": "2026-11-04T17:07:28Z",
+      "generated": "2026-11-12T00:44:59Z",
       "packages": {
         "dotnet": [
           {
@@ -3071,7 +3071,7 @@
     "pkg-latest": {
       "app_version": "4.0.20.3014",
       "arch": "amd64",
-      "generated": "2026-11-04T17:06:59Z",
+      "generated": "2026-11-12T00:44:54Z",
       "packages": {
         "dotnet": [
           {
@@ -4002,7 +4002,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.8.4"
+            "version": "2.9.0"
           },
           {
             "licenses": [
