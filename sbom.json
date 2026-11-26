@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-12T00:46:37Z",
+  "generated": "2026-11-26T09:21:16Z",
   "image": "sonarr",
   "tags": {
     "latest": {
       "app_version": "4.0.20.3014",
       "arch": "amd64",
-      "generated": "2026-11-12T00:45:56Z",
+      "generated": "2026-11-26T09:19:53Z",
       "packages": {
         "dotnet": [
           {
@@ -950,7 +950,7 @@
               "MIT"
             ],
             "name": "krb5",
-            "version": "1.22.2_3"
+            "version": "1.22.3"
           },
           {
             "licenses": [
@@ -999,7 +999,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.8.4"
+            "version": "2.9.2"
           },
           {
             "licenses": [
@@ -1048,7 +1048,7 @@
     "nightly": {
       "app_version": "4.0.20.3012",
       "arch": "amd64",
-      "generated": "2026-11-12T00:45:19Z",
+      "generated": "2026-11-26T09:20:04Z",
       "packages": {
         "dotnet": [
           {
@@ -1993,7 +1993,7 @@
               "MIT"
             ],
             "name": "krb5",
-            "version": "1.22.2_3"
+            "version": "1.22.3"
           },
           {
             "licenses": [
@@ -2042,7 +2042,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.8.4"
+            "version": "2.9.2"
           },
           {
             "licenses": [
@@ -2091,7 +2091,7 @@
     "pkg": {
       "app_version": "4.0.20.3014",
       "arch": "amd64",
-      "generated": "2026-11-12T00:44:59Z",
+      "generated": "2026-11-26T09:20:18Z",
       "packages": {
         "dotnet": [
           {
@@ -2980,7 +2980,7 @@
               "MIT"
             ],
             "name": "krb5",
-            "version": "1.22.2_3"
+            "version": "1.22.3"
           },
           {
             "licenses": [
@@ -3022,7 +3022,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.8.4"
+            "version": "2.9.2"
           },
           {
             "licenses": [
@@ -3071,7 +3071,7 @@
     "pkg-latest": {
       "app_version": "4.0.20.3014",
       "arch": "amd64",
-      "generated": "2026-11-12T00:44:54Z",
+      "generated": "2026-11-26T09:20:38Z",
       "packages": {
         "dotnet": [
           {
@@ -3936,7 +3936,8 @@
           },
           {
             "licenses": [
-              "ICU"
+              "BSD-3-Clause",
+              "Unicode-3.0"
             ],
             "name": "icu",
             "version": "76.1,1"
@@ -3960,7 +3961,7 @@
               "MIT"
             ],
             "name": "krb5",
-            "version": "1.22.2_4"
+            "version": "1.22.3"
           },
           {
             "licenses": [
@@ -4002,7 +4003,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.0"
+            "version": "2.9.3"
           },
           {
             "licenses": [
