@@ -19,15 +19,8 @@ Automated TV series collection manager that monitors, grabs, and manages your TV
 | **Source** | [https://github.com/Sonarr/Sonarr](https://github.com/Sonarr/Sonarr) |
 | **Website** | [https://sonarr.tv/](https://sonarr.tv/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
-| `develop` / `nightly` | **Develop branch** — Sonarr's pre-release channel, also published as `develop`. Sonarr has no separate nightly branch, so `nightly` and `develop` are the same build. One-way DB migrations; back up /config before switching back to release. | Alternative build. |
-| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
-| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -135,6 +128,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **Sonarr** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install sonarr
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -183,6 +184,14 @@ Open `http://<server>:8989` from another machine (the server's own browser can't
 | Port | Protocol | Description |
 |------|----------|-------------|
 | `8989` | TCP | Web UI |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
+| `develop` / `nightly` | **Develop branch** — Sonarr's pre-release channel, also published as `develop`. Sonarr has no separate nightly branch, so `nightly` and `develop` are the same build. One-way DB migrations; back up /config before switching back to release. | Alternative build. |
+| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
+| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
