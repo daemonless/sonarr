@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-10T14:10:56Z",
+  "generated": "2026-12-14T14:28:27Z",
   "image": "sonarr",
   "tags": {
     "latest": {
       "app_version": "4.0.20.3014",
       "arch": "amd64",
-      "generated": "2026-12-10T14:08:41Z",
+      "generated": "2026-12-14T14:25:40Z",
       "packages": {
         "dotnet": [
           {
@@ -683,7 +683,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -830,14 +830,14 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime-lib32",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -858,7 +858,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -900,7 +900,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -929,14 +929,14 @@
               "LGPL21+"
             ],
             "name": "gettext-runtime",
-            "version": "1.0_1"
+            "version": "1.0_2"
           },
           {
             "licenses": [
               "ICU"
             ],
             "name": "icu",
-            "version": "76.1,1"
+            "version": "76.1_1,1"
           },
           {
             "licenses": [
@@ -950,21 +950,21 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "krb5",
-            "version": "1.22.3"
+            "version": "1.22.3_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "libedit",
-            "version": "3.1.20260512,1"
+            "version": "3.1.20260512_1,1"
           },
           {
             "licenses": [
@@ -985,21 +985,21 @@
               "MIT"
             ],
             "name": "libunwind",
-            "version": "20250904"
+            "version": "20250904_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
               "APACHE20"
             ],
             "name": "openssl",
-            "version": "3.5.9,1"
+            "version": "3.5.10,1"
           },
           {
             "licenses": [
@@ -1020,7 +1020,7 @@
               "GPLv3"
             ],
             "name": "readline",
-            "version": "8.3.6"
+            "version": "8.3.6_1"
           },
           {
             "licenses": [
@@ -1034,7 +1034,7 @@
               "PD"
             ],
             "name": "sqlite3",
-            "version": "3.54.1,1"
+            "version": "3.54.1_1,1"
           }
         ],
         "go": [],
@@ -1062,7 +1062,7 @@
     "nightly": {
       "app_version": "4.0.20.3012",
       "arch": "amd64",
-      "generated": "2026-12-10T14:09:58Z",
+      "generated": "2026-12-14T14:25:55Z",
       "packages": {
         "dotnet": [
           {
@@ -1740,7 +1740,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1887,14 +1887,14 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime-lib32",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1915,7 +1915,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1957,7 +1957,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -1986,14 +1986,14 @@
               "LGPL21+"
             ],
             "name": "gettext-runtime",
-            "version": "1.0_1"
+            "version": "1.0_2"
           },
           {
             "licenses": [
               "ICU"
             ],
             "name": "icu",
-            "version": "76.1,1"
+            "version": "76.1_1,1"
           },
           {
             "licenses": [
@@ -2007,21 +2007,21 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "krb5",
-            "version": "1.22.3"
+            "version": "1.22.3_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "libedit",
-            "version": "3.1.20260512,1"
+            "version": "3.1.20260512_1,1"
           },
           {
             "licenses": [
@@ -2042,21 +2042,21 @@
               "MIT"
             ],
             "name": "libunwind",
-            "version": "20250904"
+            "version": "20250904_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
               "APACHE20"
             ],
             "name": "openssl",
-            "version": "3.5.9,1"
+            "version": "3.5.10,1"
           },
           {
             "licenses": [
@@ -2077,7 +2077,7 @@
               "GPLv3"
             ],
             "name": "readline",
-            "version": "8.3.6"
+            "version": "8.3.6_1"
           },
           {
             "licenses": [
@@ -2091,7 +2091,7 @@
               "PD"
             ],
             "name": "sqlite3",
-            "version": "3.54.1,1"
+            "version": "3.54.1_1,1"
           }
         ],
         "go": [],
@@ -2119,7 +2119,7 @@
     "pkg": {
       "app_version": "4.0.20.3014",
       "arch": "amd64",
-      "generated": "2026-12-10T14:08:29Z",
+      "generated": "2026-12-14T14:26:41Z",
       "packages": {
         "dotnet": [
           {
@@ -3113,7 +3113,7 @@
     "pkg-latest": {
       "app_version": "4.0.20.3014",
       "arch": "amd64",
-      "generated": "2026-12-10T14:09:43Z",
+      "generated": "2026-12-14T14:27:44Z",
       "packages": {
         "dotnet": [
           {
