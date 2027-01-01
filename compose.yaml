@@ -3,7 +3,7 @@ name: sonarr
 x-daemonless:
   title: "Sonarr"
   icon: ":material-television:"
-  category: "Media Management"
+  category: "Media Automation"
   description: "Automated TV series collection manager that monitors, grabs, and manages your TV library via Usenet and BitTorrent."
   upstream_url: "https://github.com/Sonarr/Sonarr"
   web_url: "https://sonarr.tv/"
